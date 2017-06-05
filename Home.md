@@ -1,9 +1,16 @@
 ## 1. 개발 방법론
 ### 1.1 TDD (Test driven development)
-1.1.1 테스트주도개발이란 무엇인가
+1.1.1 [테스트주도개발이란 무엇인가][1]
 
 
 ## 2. 개발 환경
 
 ### 2.1. Github
-2.1.1 [Github flavored markdown](https://github.com/AhnsuNa/TIL/wiki/Github-flavored-markdown)
+2.1.1 [Github flavored markdown][2]
+
+
+<!--
+참조링크
+-->
+[1]:https://github.com/AhnsuNa/TIL/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80 "테스트주도개발이란 무엇인가"
+[2]:https://github.com/AhnsuNa/TIL/wiki/Github-flavored-markdown "Github flavored markdown"
