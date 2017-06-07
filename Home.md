@@ -7,6 +7,8 @@
 ### 1.1 TDD (Test driven development)
 1.1.1 [테스트주도개발이란 무엇인가][1]
 
+### 1.2 Machine Learning
+1.2.1 [기계학습이란 무엇인가]
 
 ## 2. 개발 환경
 
