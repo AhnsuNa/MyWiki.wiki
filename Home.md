@@ -24,7 +24,7 @@
 3.1.1 [오픈소스 참여하기][5]
 
 ### 3.2 소프트웨어 장인 정신
-3.2.1 코드 카타
+3.2.1 [코드 카타][6]
 
 <!--
 참조링크
@@ -34,3 +34,4 @@
 [3]:https://github.com/AhnsuNa/MyWiki/wiki/CORBA-(Common-Object-Request-Broker-Architecture) "CORBA (Common Object Request Broker Architecture)"
 [4]:https://github.com/AhnsuNa/TIL/wiki/Github-flavored-markdown "Github flavored markdown"
 [5]:https://github.com/AhnsuNa/MyWiki/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0 "오픈소스 참여하기"
+[6]:https://github.com/AhnsuNa/MyWiki/wiki/%EC%BD%94%EB%93%9C-%EC%B9%B4%ED%83%80 "코드 카타"
