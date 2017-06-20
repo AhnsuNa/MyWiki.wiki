@@ -4,7 +4,7 @@
 ```
 
 ## 1. 개발 방법론
-### 1.1 TDD (Test driven development)
+### 1.1 TDD (Test Driven Development)
 1.1.1 [테스트주도개발이란 무엇인가][1]
 
 ### 1.2 Machine Learning
