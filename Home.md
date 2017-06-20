@@ -10,6 +10,9 @@
 ### 1.2 Machine Learning
 1.2.1 [기계학습이란 무엇인가][2]
 
+### 1.3 OOP (Object-Oriented Programming)
+1.3.1 CORBA
+
 ## 2. 개발 환경
 
 ### 2.1. Github
