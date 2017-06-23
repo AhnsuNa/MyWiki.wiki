@@ -17,7 +17,7 @@
 
 ### 2.1 형상 관리 (Configuration management)
 
-#### 2.1.1 Github
+#### 2.1.1 Git
 
 #### 2.1.2 SVN
 
