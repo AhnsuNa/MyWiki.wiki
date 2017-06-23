@@ -4,8 +4,7 @@
 ```
 
 ## 1. 개발 방법론
-### 1.1 TDD (Test Driven Development)
-1.1.1 [테스트주도개발이란 무엇인가][1]
+### 1.1 [TDD (Test Driven Development)][1]
 
 ### 1.2 [Machine Learning][2]
 
@@ -31,7 +30,7 @@
 <!--
 참조링크
 -->
-[1]:https://github.com/AhnsuNa/TIL/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80 "테스트주도개발이란 무엇인가"
+[1]:https://github.com/AhnsuNa/MyWiki/wiki/TDD-(Test-Driven-Development) "TDD (Test Driven Development)"
 [2]:https://github.com/AhnsuNa/MyWiki/wiki/Machine-learing "Machine learing"
 [3]:https://github.com/AhnsuNa/MyWiki/wiki/CORBA-(Common-Object-Request-Broker-Architecture) "CORBA (Common Object Request Broker Architecture)"
 [4]:https://github.com/AhnsuNa/MyWiki/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0 "오픈소스 참여하기"
